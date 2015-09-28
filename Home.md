@@ -1,4 +1,4 @@
-# Компиляция клиента
+# Компиляция библиотека jpeg9a
 
 1. Скачиваем [mingw-get-setup.exe][mingw-get], устанавливаем в папку C:\MinGW
 2. Открываем MinGW Installation Manager
@@ -7,8 +7,10 @@
 5. Щёлкаем в меню Installation -> Apply Changes -> Apply, далее происходит установка
 6. После установки щёлкаем Close
 7. Аналогично производим установку mingw32-base
-8. Качаем [fstab][fstab]
+8. Качаем [fstab][fstab], копируем его в C:\MinGW\msys\1.0\etc\
+9. Качаем библиотеку [jpegsr9a][jpegsr9a]
 
 
 [mingw-get]: https://mega.nz/#F!awZB1B7b!MlUiXXei1i5AAQ6ph6R1AQ
 [fstab]: https://mega.nz/#F!awZB1B7b!MlUiXXei1i5AAQ6ph6R1AQ
+[jpegsr9a]: http://www.ijg.org/files/jpegsr9a.zip
