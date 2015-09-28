@@ -8,7 +8,7 @@
 6. После установки щёлкаем Close
 7. Аналогично производим установку mingw32-base
 8. Качаем [fstab][fstab], копируем его в C:\MinGW\msys\1.0\etc\
-9. Качаем библиотеку [jpegsr9a][jpegsr9a]
+9. Качаем архив с исходным кодом библиотеки [jpegsr9a.zip][jpegsr9a]
 
 
 [mingw-get]: https://mega.nz/#F!awZB1B7b!MlUiXXei1i5AAQ6ph6R1AQ
