@@ -14,8 +14,10 @@
 11. Запускаем C:\MinGW\msys\1.0\msys.bat, откроется окно терминала
 12. Переходим, используя терминал, в папку с исходным кодом библиотеки (cd /c/Users/<имя пользователя>/Downloads/jpegsr9a/jpeg-9a)
 13. Запускаем в терминале команду ./configure --prefix=/mingw
-14. 
-
+14. Открываем в блокноте jconfig.h
+15. Меняем #undef HAVE_PROTOTYPES на #define HAVE_PROTOTYPES 1, сохраняем jconfig.h
+16. Запускаем в терминале make, ждём окончания компиляции
+17. Копируем полученные библиотеки libjpeg-9.dll, libjpeg.a, libjpeg.dll.a из подпапки .libs
 
 [mingw-get]: https://mega.nz/#F!awZB1B7b!MlUiXXei1i5AAQ6ph6R1AQ
 [fstab]: https://mega.nz/#F!awZB1B7b!MlUiXXei1i5AAQ6ph6R1AQ
