@@ -2,4 +2,4 @@
 
 * [Компиляция libjpeg][LibjpegCompilation]
 
-[LibjpegCompilation]: 
+[LibjpegCompilation]: https://github.com/DenisBabarykin/SeaBattle/wiki/LibjpegCompilation
