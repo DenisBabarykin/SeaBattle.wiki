@@ -1,4 +1,4 @@
-# Документация
+# Документация 
 
 * [Компиляция libjpeg][LibjpegCompilation]
 
