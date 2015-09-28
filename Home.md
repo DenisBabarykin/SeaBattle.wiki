@@ -1,5 +1,6 @@
 # Компиляция библиотека jpeg9a
-** !!! Лучше отключить антивирус (avast, например) !!! **
+**Лучше отключить антивирус (avast, например)**
+
 1. Скачиваем [mingw-get-setup.exe][mingw-get], устанавливаем в папку C:\MinGW
 2. Открываем MinGW Installation Manager
 3. Щёлкаем на Basic Setup
