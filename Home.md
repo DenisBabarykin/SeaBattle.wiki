@@ -1,0 +1,14 @@
+# Компиляция клиента
+
+1. Скачиваем [mingw-get-setup.exe][mingw-get], устанавливаем в папку C:\MinGW
+2. Открываем MinGW Installation Manager
+3. Щёлкаем на Basic Setup
+4. Выбираем msys-base, щёлкнув в checkbox слева от названия пакета, выбрав Mark for installation
+5. Щёлкаем в меню Installation -> Apply Changes -> Apply, далее происходит установка
+6. После установки щёлкаем Close
+7. Аналогично производим установку mingw32-base
+8. Качаем [fstab][fstab]
+
+
+[mingw-get]: https://mega.nz/#F!awZB1B7b!MlUiXXei1i5AAQ6ph6R1AQ
+[fstab]: https://mega.nz/#F!awZB1B7b!MlUiXXei1i5AAQ6ph6R1AQ
