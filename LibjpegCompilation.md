@@ -18,6 +18,7 @@
 15. Меняем #undef HAVE_PROTOTYPES на #define HAVE_PROTOTYPES 1, сохраняем jconfig.h
 16. Запускаем в терминале make, ждём окончания компиляции
 17. Копируем полученные библиотеки libjpeg-9.dll, libjpeg.a, libjpeg.dll.a из подпапки .libs
+18. Копируем заголовочные файлы из src\Client\libs-dir в папку \includes компилятора.
 
 [mingw-get]: https://mega.nz/#F!awZB1B7b!MlUiXXei1i5AAQ6ph6R1AQ
 [fstab]: https://mega.nz/#F!awZB1B7b!MlUiXXei1i5AAQ6ph6R1AQ
