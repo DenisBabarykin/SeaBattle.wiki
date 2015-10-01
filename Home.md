@@ -1,5 +1,5 @@
 # Документация 
 
-* [Компиляция libjpeg][LibjpegCompilation]
+* [Компиляция libjpeg][LibjpegCompilationWin]
 
-[LibjpegCompilation]: https://github.com/DenisBabarykin/SeaBattle/wiki/LibjpegCompilation
+[LibjpegCompilationWin]: https://github.com/DenisBabarykin/SeaBattle/wiki/LibjpegCompilationWin
